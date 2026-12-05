@@ -2,6 +2,8 @@
 
 基于 Python + tkinter + yt-dlp 的 Windows 桌面视频下载工具。粘贴链接、选择画质即可下载，支持最高 4K/8K、多链接并行、播放列表/分P 批量下载。
 
+[**下载 Windows 安装包**](https://github.com/lyl-pua/video-downloader/releases/latest)
+
 ## 功能
 
 - **最高 4K/8K**：自动选择站点最高画质，音视频合并为 MP4
