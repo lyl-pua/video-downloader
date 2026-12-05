@@ -1,0 +1,4 @@
+yt-dlp>=2024.0.0
+
+# 可选：WebView 版界面（app_web.pyw）
+# pywebview>=5.0

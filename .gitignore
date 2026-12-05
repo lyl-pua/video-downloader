@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / Inno Setup 产物
+build/
+dist/
+installer/*.exe
+installer/*.log
+
+# 本地临时文件与截图
+.tmp/
+*.log
+
+# 个人下载脚本 / 数据
+续下零基础学英语系列.bat
+cookies/
+*.cookies.txt
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
